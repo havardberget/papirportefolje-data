@@ -1,14 +1,14 @@
 {
-  "run_at_utc": "2026-11-28T00:14:54Z",
+  "run_at_utc": "2026-11-28T16:29:11Z",
   "mode": "dividends",
-  "api_calls": 25,
-  "prices_added": 11,
+  "api_calls": 14,
+  "prices_added": 0,
   "dividend_rows": 4,
   "account": {
     "apiRequests": 20,
     "apiRequestsDate": "2026-11-28",
     "dailyRateLimit": 20,
-    "extraLimit": 260
+    "extraLimit": 248
   },
   "notes": [],
   "errors": []
