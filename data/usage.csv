@@ -30,3 +30,4 @@ run_at_utc,mode,script_requests,api_before,api_after,counted_this_run,daily_limi
 2026-12-02T14:10:02Z,prices-daily,13,20,13,,20,225
 2026-12-03T18:29:10Z,prices-daily,3,13,13,,20,225
 2026-12-04T23:32:45Z,prices-full,13,13,13,,20,215
+2026-12-05T16:41:11Z,dividends,12,13,12,,20,215
