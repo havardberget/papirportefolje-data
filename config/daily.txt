@@ -1,6 +1,7 @@
 # Aksjer som eies av minst én portefølje. Hentes hver børsdag.
-# Alle aksjene i universe.csv hentes på fredager. OBX hentes alltid.
+# Alle aksjene i universe.csv hentes på fredager. OBX, DNBGI og BRENT hentes alltid.
 # DNBGI = fondet DNB Global Indeks A (sammenligning i grafen, eies ikke).
+# BRENT = oljepris Brent spot i USD per fat (XBRUSD.FOREX), vises i grafen.
 FRO
 KOG
 EQNR

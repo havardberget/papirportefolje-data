@@ -2,13 +2,14 @@ name: Hent kurser
 
 on:
   schedule:
-    - cron: "45 16 * * 1-5"   # børsdager 17:45 (vinter) / 18:45 (sommer) norsk tid
-    - cron: "0 8 * * 6"       # lørdag morgen: utbytte
+    - cron: "45 16 * * 1-5"   # børsdager 17:45 (vinter) / 18:45 (sommer) norsk tid: kurser
+    - cron: "0 8 * * 6"       # lørdag morgen: fyller manglende fredagskurser
+    - cron: "0 8 * * 0"       # søndag morgen: utbytte (egen kvote, ikke samme døgn som fredagskursene)
   workflow_dispatch:
     inputs:
       mode:
-        description: "prices-daily | prices-full | dividends | all"
-        default: "all"
+        description: "prices | dividends | all"
+        default: "prices"
   push:
     branches: [main]
     paths: [".github/workflows/**", "scripts/**"]
@@ -35,10 +36,10 @@ jobs:
         run: |
           case "$EVENT" in
             workflow_dispatch) m="$INPUT_MODE" ;;
-            push) m="all" ;;
-            *) case "$(date -u +%u)" in 6) m="dividends" ;; 5) m="prices-full" ;; *) m="prices-daily" ;; esac ;;
+            push) m="prices" ;;
+            *) case "$(TZ=Europe/Oslo date +%u)" in 7) m="dividends" ;; *) m="prices" ;; esac ;;
           esac
-          case "$m" in prices-daily|prices-full|dividends|all) ;; *) echo "Ugyldig modus"; exit 1 ;; esac
+          case "$m" in prices|prices-daily|prices-full|dividends|all) ;; *) echo "Ugyldig modus"; exit 1 ;; esac
           echo "mode=$m" >> "$GITHUB_OUTPUT"
 
       - name: Hent data
