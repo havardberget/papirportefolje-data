@@ -1,22 +1,19 @@
 {
-  "run_at_utc": "2026-12-12T23:30:05Z",
-  "mode": "dividends",
+  "run_at_utc": "2026-12-13T23:23:57Z",
+  "mode": "prices",
   "api_calls": 0,
   "budget_start": {
-    "free": 0,
+    "free": 20,
     "extra": 115
   },
   "target_date": "2026-12-11",
   "prices_added": 0,
-  "dividend_rows": 0,
   "account": {
     "apiRequests": 20,
     "apiRequestsDate": "2026-12-12",
     "dailyRateLimit": 20,
     "extraLimit": 115
   },
-  "notes": [
-    "10 kall utsatt for å holde kvoten"
-  ],
+  "notes": [],
   "errors": []
 }
