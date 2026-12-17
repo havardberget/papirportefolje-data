@@ -1,22 +1,21 @@
 {
-  "run_at_utc": "2026-12-16T23:15:44Z",
+  "run_at_utc": "2026-12-17T20:48:32Z",
   "mode": "prices",
-  "api_calls": 7,
+  "api_calls": 13,
   "budget_start": {
-    "free": 7,
+    "free": 20,
     "extra": 115
   },
-  "target_date": "2026-12-16",
-  "prices_added": 7,
+  "target_date": "2026-12-17",
+  "prices_added": 16,
   "account": {
-    "apiRequests": 20,
-    "apiRequestsDate": "2026-12-16",
+    "apiRequests": 13,
+    "apiRequestsDate": "2026-12-17",
     "dailyRateLimit": 20,
     "extraLimit": 115
   },
   "notes": [
-    "Mangler fortsatt kurs for ORK, HAUTO, KMAR, OBX, DNBGI, BRENT (hentes neste kjøring)",
-    "6 kall utsatt for å holde kvoten"
+    "Mangler fortsatt kurs for DNBGI, BRENT (hentes neste kjøring)"
   ],
   "errors": []
 }
