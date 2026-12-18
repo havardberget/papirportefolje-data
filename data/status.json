@@ -1,18 +1,18 @@
 {
-  "run_at_utc": "2026-12-17T20:48:32Z",
+  "run_at_utc": "2026-12-18T20:49:22Z",
   "mode": "prices",
-  "api_calls": 13,
+  "api_calls": 23,
   "budget_start": {
     "free": 20,
     "extra": 115
   },
-  "target_date": "2026-12-17",
-  "prices_added": 16,
+  "target_date": "2026-12-18",
+  "prices_added": 62,
   "account": {
-    "apiRequests": 13,
-    "apiRequestsDate": "2026-12-17",
+    "apiRequests": 20,
+    "apiRequestsDate": "2026-12-18",
     "dailyRateLimit": 20,
-    "extraLimit": 115
+    "extraLimit": 112
   },
   "notes": [
     "Mangler fortsatt kurs for DNBGI, BRENT (hentes neste kjøring)"
