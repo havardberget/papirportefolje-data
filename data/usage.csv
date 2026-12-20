@@ -45,3 +45,4 @@ run_at_utc,mode,script_requests,api_before,api_after,counted_this_run,daily_limi
 2026-12-17T20:48:32Z,prices,13,20,13,,20,115
 2026-12-18T20:49:22Z,prices,23,13,20,,20,112
 2026-12-19T13:42:32Z,prices,2,20,2,,20,112
+2026-12-20T13:58:26Z,dividends,11,2,11,,20,112
