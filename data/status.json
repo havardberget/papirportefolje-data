@@ -1,22 +1,19 @@
 {
-  "run_at_utc": "2026-12-20T13:58:26Z",
-  "mode": "dividends",
-  "api_calls": 11,
+  "run_at_utc": "2026-12-21T23:16:11Z",
+  "mode": "prices",
+  "api_calls": 13,
   "budget_start": {
     "free": 20,
     "extra": 112
   },
-  "target_date": "2026-12-18",
-  "prices_added": 0,
-  "dividend_rows": 5,
+  "target_date": "2026-12-21",
+  "prices_added": 13,
   "account": {
-    "apiRequests": 11,
-    "apiRequestsDate": "2026-12-20",
+    "apiRequests": 13,
+    "apiRequestsDate": "2026-12-21",
     "dailyRateLimit": 20,
     "extraLimit": 112
   },
-  "notes": [
-    "Mangler fortsatt kurs for BRENT (hentes neste kjøring)"
-  ],
+  "notes": [],
   "errors": []
 }
