@@ -1,19 +1,21 @@
 {
-  "run_at_utc": "2026-12-21T23:16:11Z",
+  "run_at_utc": "2026-12-22T21:41:51Z",
   "mode": "prices",
   "api_calls": 13,
   "budget_start": {
     "free": 20,
     "extra": 112
   },
-  "target_date": "2026-12-21",
-  "prices_added": 13,
+  "target_date": "2026-12-22",
+  "prices_added": 12,
   "account": {
     "apiRequests": 13,
-    "apiRequestsDate": "2026-12-21",
+    "apiRequestsDate": "2026-12-22",
     "dailyRateLimit": 20,
     "extraLimit": 112
   },
-  "notes": [],
+  "notes": [
+    "Mangler fortsatt kurs for DNBGI (hentes neste kjøring)"
+  ],
   "errors": []
 }
