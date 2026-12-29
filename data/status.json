@@ -1,17 +1,16 @@
 {
-  "run_at_utc": "2026-12-27T14:59:01Z",
-  "mode": "dividends",
-  "api_calls": 10,
+  "run_at_utc": "2026-12-29T00:48:13Z",
+  "mode": "prices",
+  "api_calls": 13,
   "budget_start": {
     "free": 20,
     "extra": 109
   },
-  "target_date": "2026-12-23",
-  "prices_added": 0,
-  "dividend_rows": 5,
+  "target_date": "2026-12-28",
+  "prices_added": 13,
   "account": {
-    "apiRequests": 10,
-    "apiRequestsDate": "2026-12-27",
+    "apiRequests": 13,
+    "apiRequestsDate": "2026-12-29",
     "dailyRateLimit": 20,
     "extraLimit": 109
   },
