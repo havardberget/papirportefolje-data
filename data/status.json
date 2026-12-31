@@ -1,13 +1,13 @@
 {
-  "run_at_utc": "2026-12-31T00:06:23Z",
+  "run_at_utc": "2026-12-31T22:15:32Z",
   "mode": "prices",
-  "api_calls": 23,
+  "api_calls": 0,
   "budget_start": {
-    "free": 20,
-    "extra": 109
+    "free": 0,
+    "extra": 106
   },
   "target_date": "2026-12-30",
-  "prices_added": 49,
+  "prices_added": 0,
   "account": {
     "apiRequests": 20,
     "apiRequestsDate": "2026-12-31",
